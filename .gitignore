@@ -1,0 +1,7 @@
+# dados brutos (grandes)
+data/INFLUD*.csv
+# ambiente virtual e caches
+.venv/
+venv/
+__pycache__/
+*.pyc

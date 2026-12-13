@@ -1,0 +1,2 @@
+cenario,beta,N_ef,E0,R0_modelo,taxa_ataque,RMSE,MAE,erro_dia_pico,pico_obs_suave,pico_sim,erro_rel_pico
+ajuste_completo,0.3789,13400.6481,31.6198,1.1368,0.2522,5.7959,4.5742,7,43.2857,33.2569,-0.2317
