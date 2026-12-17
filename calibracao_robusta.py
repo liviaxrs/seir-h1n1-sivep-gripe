@@ -29,7 +29,7 @@ import pandas as pd
 from scipy import stats
 
 BASE_DIR = Path(__file__).resolve().parent
-CSV_PADRAO = BASE_DIR / "Data" / "curva_real_h1n1.csv"
+CSV_PADRAO = BASE_DIR / "data" / "curva_real_h1n1.csv"
 SAIDA_DIR = BASE_DIR / "resultados"
 FIG_DIR = BASE_DIR / "figuras"
 
